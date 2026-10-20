@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.bak
+rootfs/
+iso/
+out/
+*.iso
+CHANGES_MADE.md
+*.yaml
+groups/
+test_roriso.py
